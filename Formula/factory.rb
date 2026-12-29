@@ -5,8 +5,8 @@ class Factory < Formula
   homepage "https://github.com/luca-trifilio/factory"
   url "https://github.com/luca-trifilio/factory.git",
       using:    :git,
-      tag:      "v0.7.3",
-      revision: "dda2a4807a963448e0bc8b04fb4b995d1ceb52be"
+      tag:      "v0.7.4",
+      revision: "590654b108399548d3f59007ebd3a27baab72f73"
   license :cannot_represent
 
   depends_on "uv" => :build
